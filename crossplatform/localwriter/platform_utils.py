@@ -65,8 +65,8 @@ def is_own_window(win) -> bool:
     return bool(win) and window_pid(win) == os.getpid()
 
 
-KOFI_URL = "https://ko-fi.com/ipotato"
-WEBSITE_URL = "https://icedpotat.github.io/"
+KOFI_URL = "https://ko-fi.com/wintercarrot"
+WEBSITE_URL = "https://wintercarrot.github.io/"
 
 
 def open_url(url: str):

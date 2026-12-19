@@ -362,8 +362,8 @@ func deliver(_ out: String, _ placement: Placement, kind: String, target: NSRunn
 }
 
 enum Links {
-    static let kofi = URL(string: "https://ko-fi.com/ipotato")!
-    static let website = URL(string: "https://icedpotat.github.io/")!
+    static let kofi = URL(string: "https://ko-fi.com/wintercarrot")!
+    static let website = URL(string: "https://wintercarrot.github.io/")!
 }
 
 // MARK: - Ollama
